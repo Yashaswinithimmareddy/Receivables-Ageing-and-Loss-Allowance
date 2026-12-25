@@ -1,0 +1,32 @@
+type,segment,customer_or_ref,bucket,balance,loss_rate,ecl,basis
+Collective,Distributor,Pool,Not due,81245842,0.004377,355644,Pooled 12m roll rate x 85% tail
+Collective,Distributor,Pool,1-30,19234483,0.013521,260061,Pooled 12m roll rate x 85% tail
+Collective,Distributor,Pool,31-60,3839261,0.053342,204793,Pooled 12m roll rate x 85% tail
+Collective,Distributor,Pool,61-90,1320346,0.144812,191202,Pooled 12m roll rate x 85% tail
+Collective,Distributor,Pool,91-120,1379854,0.318172,439031,Pooled 12m roll rate x 85% tail
+Collective,Distributor,Pool,121-150,379340,0.398065,151002,Pooled 12m roll rate x 85% tail
+Collective,Distributor,Pool,Over 210,550420,0.85,467857,Pooled 12m roll rate x 85% tail
+Collective,Retail chain,Pool,Not due,57130745,0.004377,250083,Pooled 12m roll rate x 85% tail
+Collective,Retail chain,Pool,1-30,13752057,0.013521,185936,Pooled 12m roll rate x 85% tail
+Collective,Retail chain,Pool,31-60,2405314,0.053342,128304,Pooled 12m roll rate x 85% tail
+Collective,Retail chain,Pool,61-90,135594,0.144812,19636,Pooled 12m roll rate x 85% tail
+Collective,Retail chain,Pool,181-210,39860,0.85,33881,Pooled 12m roll rate x 85% tail
+Collective,Retail chain,Pool,Over 210,822297,0.85,698952,Pooled 12m roll rate x 85% tail
+Collective,Online seller,Pool,Not due,5098064,0.004377,22316,Pooled 12m roll rate x 85% tail
+Collective,Online seller,Pool,1-30,3796692,0.013521,51333,Pooled 12m roll rate x 85% tail
+Collective,Online seller,Pool,31-60,1014079,0.053342,54093,Pooled 12m roll rate x 85% tail
+Collective,Online seller,Pool,61-90,13119,0.144812,1900,Pooled 12m roll rate x 85% tail
+Collective,Online seller,Pool,91-120,4020,0.318172,1279,Pooled 12m roll rate x 85% tail
+Collective,Online seller,Pool,151-180,2727,0.734575,2003,Pooled 12m roll rate x 85% tail
+Collective,Hotel supply,Pool,Not due,5001052,0.005472,27364,Hotel supply 1.25x adj (cap 100%)
+Collective,Hotel supply,Pool,1-30,3915627,0.016901,66177,Hotel supply 1.25x adj (cap 100%)
+Collective,Hotel supply,Pool,31-60,1536112,0.066677,102424,Hotel supply 1.25x adj (cap 100%)
+Collective,Hotel supply,Pool,61-90,469654,0.181015,85014,Hotel supply 1.25x adj (cap 100%)
+Collective,Hotel supply,Pool,91-120,166078,0.397715,66052,Hotel supply 1.25x adj (cap 100%)
+Collective,Hotel supply,Pool,121-150,0,0.497581,0,Hotel supply 1.25x adj (cap 100%)
+Collective,Hotel supply,Pool,151-180,0,0.918219,0,Hotel supply 1.25x adj (cap 100%)
+Collective,Hotel supply,Pool,181-210,0,1.0,0,Hotel supply 1.25x adj (cap 100%)
+Collective,Hotel supply,Pool,Over 210,0,1.0,0,Hotel supply 1.25x adj (cap 100%)
+Specific,Distributor,C-017 Indu Brass Emporium (full balance),Over 210 / 91-210,7820130,0.9,7038117,Insolvency proceedings (14 Oct 2026); legal adviser expects ~10% recovery
+Specific,Retail chain,C-042 Garima Home Centre LLP (PHW/26-27/01262),1-30,557151,0.4,222860,Disputed damaged cartons; sales head expects ~40% credit note settlement
+Specific,Retail chain,C-042 Garima Home Centre LLP (PHW/26-27/01394),1-30,474052,0.4,189621,Disputed damaged cartons; sales head expects ~40% credit note settlement

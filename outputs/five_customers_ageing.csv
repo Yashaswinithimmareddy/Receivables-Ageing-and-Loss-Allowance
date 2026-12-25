@@ -1,0 +1,6 @@
+customer_code,customer_name,segment,city,credit_terms_days,deducts_tds,invoices_apr26_on,total_invoiced,total_paid_incl_tds,tds_deducted,not_due,1_to_30,31_to_60,61_to_90,more_than_90,total_open,total_overdue,pct_overdue,oldest_overdue_due_date,max_days_late
+C-014,Mrinal Hospitality Supplies,Hotel supply,Bhopal,45,No,35,6388448,3527465,0,1553525,732632,297672,151191,125963,2860983,1307458,45.7,2026-08-25,97
+C-010,Toral Home Centre LLP,Retail chain,Raipur,90,Yes,41,18539995,9551740,9551,8561925,290736,0,135594,0,8988255,426330,4.7,2026-09-26,65
+C-025,Mahika Kitchenware Distributors,Distributor,Agra,45,Yes,35,11442600,5925361,5926,2643689,2667942,205608,0,0,5517239,2873550,52.1,2026-10-18,43
+C-045,Saumya Digital Commerce,Online seller,Bhubaneswar,30,No,46,1746870,943124,0,152138,425305,226303,0,0,803746,651608,81.1,2026-10-02,59
+C-038,Omkar Catering Equipment Co,Hotel supply,Kolkata,45,No,17,2549847,1562788,0,703989,115961,126994,0,40115,987059,283070,28.7,2026-08-18,104

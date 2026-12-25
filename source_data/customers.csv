@@ -1,0 +1,69 @@
+customer_code,customer_name,segment,city,credit_terms_days,deducts_tds,customer_since,status
+C-001,Ujjwala Home Centre LLP,Retail chain,Ahmedabad,60,Yes,2021-10-01,Active
+C-002,Nikunj Digital Commerce,Online seller,Mumbai,30,No,2022-01-01,Active
+C-003,Nupur Steel House,Distributor,Bengaluru,60,No,2020-12-01,Active
+C-004,Aarohi Hotelware Traders,Hotel supply,Nagpur,45,No,2022-08-01,Active
+C-005,Hiral Kitchenware Distributors,Distributor,Gurugram,60,No,2019-03-01,Active
+C-006,Kamakshi Utensil Agencies,Distributor,Gurugram,45,No,2023-10-01,Active
+C-007,Ekansh Enterprises,Distributor,Ludhiana,45,No,2021-01-01,Active
+C-008,Trilok Enterprises,Distributor,Bhubaneswar,45,No,2019-05-01,Inactive
+C-009,Vaidehi eRetail Pvt Ltd,Online seller,Pune,30,No,2019-12-01,Active
+C-010,Toral Home Centre LLP,Retail chain,Raipur,90,Yes,2021-06-01,Active
+C-011,Ritambhara Steel House,Distributor,Noida,45,Yes,2020-11-01,Inactive
+C-012,Lata Home Centre LLP,Retail chain,Raipur,60,Yes,2019-04-01,Active
+C-013,Harit Direct,Online seller,Ludhiana,30,No,2021-01-01,Active
+C-014,Mrinal Hospitality Supplies,Hotel supply,Bhopal,45,No,2020-06-01,Active
+C-015,Basant Trading Company,Distributor,Prayagraj,45,Yes,2022-06-01,Active
+C-016,Sajal Brass Emporium,Distributor,Ludhiana,60,No,2022-07-01,Active
+C-017,Indu Brass Emporium,Distributor,Raipur,60,Yes,2022-07-01,Credit hold
+C-018,Pankhuri Brass Emporium,Distributor,Coimbatore,45,Yes,2022-12-01,Active
+C-019,Falgun Kitchenware Distributors,Distributor,Bareilly,60,No,2023-07-01,Active
+C-020,Navya Catering Equipment Co,Hotel supply,Bengaluru,45,No,2022-06-01,Active
+C-021,Yugal Homeware Distributors,Distributor,Prayagraj,60,No,2022-12-01,Active
+C-022,Bhumi Digital Commerce,Online seller,Noida,30,No,2022-06-01,Active
+C-023,Dhruv Home Centre LLP,Retail chain,Kanpur,60,Yes,2022-02-01,Active
+C-024,Darpan Homeware Distributors,Distributor,Raipur,45,No,2019-08-01,Active
+C-025,Mahika Kitchenware Distributors,Distributor,Agra,45,Yes,2020-04-01,Active
+C-026,Tanvika Digital Commerce,Online seller,Chandigarh,30,No,2019-03-01,Active
+C-027,Kanak Family Mart Pvt Ltd,Retail chain,Hyderabad,60,Yes,2023-11-01,Active
+C-028,Jharna Trading Company,Distributor,Meerut,45,Yes,2022-07-01,Active
+C-029,Pallav Hotelware Traders,Hotel supply,Kochi,45,No,2022-01-01,Active
+C-030,Lalima Brass Emporium,Distributor,Ahmedabad,60,No,2025-10-01,Active
+C-031,Lokesh Bartan Bhandar,Distributor,Varanasi,60,No,2020-08-01,Active
+C-032,Jyotsna Utensil Agencies,Distributor,Nagpur,60,No,2019-07-01,Active
+C-033,Ishani Home Stores Pvt Ltd,Retail chain,Dehradun,90,Yes,2023-06-01,Active
+C-034,Barkha Utensil Agencies,Distributor,Bhopal,45,No,2020-03-01,Active
+C-035,Dhara Online Retail LLP,Online seller,Patna,30,No,2020-02-01,Active
+C-036,Nirmal Direct,Online seller,Hyderabad,30,No,2023-06-01,Active
+C-037,Hridya Digital Commerce,Online seller,Noida,30,No,2022-10-01,Active
+C-038,Omkar Catering Equipment Co,Hotel supply,Kolkata,45,No,2023-11-01,Active
+C-039,Prerna Catering Equipment Co,Hotel supply,Bareilly,45,No,2019-12-01,Active
+C-040,Gagan Digital Commerce,Online seller,Meerut,30,No,2021-11-01,Active
+C-041,Jaanvi Kitchenware Distributors,Distributor,Gurugram,45,No,2022-08-01,Active
+C-042,Garima Home Centre LLP,Retail chain,Bengaluru,60,Yes,2022-04-01,Active
+C-043,Charvi Kitchenware Distributors,Distributor,Prayagraj,60,No,2021-01-01,Active
+C-044,Megh Utensil Agencies,Distributor,Prayagraj,45,No,2022-10-01,Active
+C-045,Saumya Digital Commerce,Online seller,Bhubaneswar,30,No,2020-06-01,Active
+C-046,Ambar Trading Company,Distributor,Kochi,45,No,2022-08-01,Active
+C-047,Sankalp Kitchenware Distributors,Distributor,Pune,45,No,2020-05-01,Active
+C-048,Jivika Utensil Agencies,Distributor,Pune,45,No,2019-12-01,Active
+C-049,Kirti Brass Emporium,Distributor,Meerut,60,No,2020-01-01,Active
+C-050,Vandana Homeware Distributors,Distributor,Jaipur,45,No,2021-03-01,Active
+C-051,Raunak Homeware Distributors,Distributor,Dehradun,45,No,2021-08-01,Active
+C-052,Chhavi Kitchenware Distributors,Distributor,Surat,45,No,2021-01-01,Active
+C-053,Udit Utensil Agencies,Distributor,Ranchi,60,No,2021-06-01,Active
+C-054,Rachit Home Stores Pvt Ltd,Retail chain,Prayagraj,90,Yes,2023-04-01,Active
+C-055,Himadri Hotelware Traders,Hotel supply,Patna,45,No,2020-11-01,Inactive
+C-056,Ishita Direct,Online seller,Hyderabad,30,No,2020-09-01,Active
+C-057,Yashas Hospitality Supplies,Hotel supply,Delhi,45,No,2023-02-01,Active
+C-058,Manthan Trading Company,Distributor,Noida,45,No,2022-01-01,Active
+C-059,Vihaan Steel House,Distributor,Chennai,45,No,2021-04-01,Active
+C-060,Komal Utensil Agencies,Distributor,Mumbai,45,No,2020-10-01,Active
+C-061,Chirag Brass Emporium,Distributor,Raipur,45,No,2019-07-01,Active
+C-062,Bhavya eRetail Pvt Ltd,Online seller,Chennai,30,No,2019-04-01,Active
+C-063,Divit Direct,Online seller,Chennai,30,No,2019-06-01,Inactive
+C-064,Urmila Bartan Bhandar,Distributor,Dehradun,60,No,2023-10-01,Active
+C-065,Gauravi Steel House,Distributor,Coimbatore,45,No,2020-04-01,Active
+C-066,Chaitanya Enterprises,Distributor,Jaipur,45,No,2021-07-01,Active
+C-067,Anokhi Lifestyle Retail Pvt Ltd,Retail chain,Varanasi,60,Yes,2019-05-01,Active
+C-068,Eshan Brass Emporium,Distributor,Agra,60,No,2022-05-01,Active

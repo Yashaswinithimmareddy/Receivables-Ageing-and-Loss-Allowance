@@ -1,0 +1,69 @@
+customer_code,customer_name,segment,not_due,1-30,31-60,61-90,91-120,121-150,151-180,181-210,over_210,total_open,unapplied_credit,net_balance
+C-001,Ujjwala Home Centre LLP,Retail chain,5622127,3939128,0,0,0,0,0,0,0,9561255,0,9561255
+C-002,Nikunj Digital Commerce,Online seller,421456,840421,636391,0,0,0,0,0,0,1898268,0,1898268
+C-003,Nupur Steel House,Distributor,4369459,85706,162348,0,0,0,0,0,0,4617513,0,4617513
+C-004,Aarohi Hotelware Traders,Hotel supply,483442,333364,0,160250,0,0,0,0,0,977056,0,977056
+C-005,Hiral Kitchenware Distributors,Distributor,4594627,899497,0,0,0,0,0,0,0,5494124,0,5494124
+C-006,Kamakshi Utensil Agencies,Distributor,2195797,762664,172421,0,0,0,0,0,0,3130882,0,3130882
+C-007,Ekansh Enterprises,Distributor,719308,1011185,0,0,0,0,0,0,0,1730493,0,1730493
+C-008,Trilok Enterprises,Distributor,0,0,0,0,0,0,0,0,0,0,0,0
+C-009,Vaidehi eRetail Pvt Ltd,Online seller,666705,206328,0,0,0,0,0,0,0,873033,0,873033
+C-010,Toral Home Centre LLP,Retail chain,8561925,290736,0,135594,0,0,0,0,0,8988255,0,8988255
+C-011,Ritambhara Steel House,Distributor,0,0,0,0,0,0,0,0,0,0,0,0
+C-012,Lata Home Centre LLP,Retail chain,3403027,0,0,0,0,0,0,0,0,3403027,0,3403027
+C-013,Harit Direct,Online seller,221362,289074,51299,0,0,0,0,0,0,561735,0,561735
+C-014,Mrinal Hospitality Supplies,Hotel supply,1553525,732632,297672,151191,125963,0,0,0,0,2860983,0,2860983
+C-015,Basant Trading Company,Distributor,2270494,824364,237643,0,0,0,0,0,0,3332501,0,3332501
+C-016,Sajal Brass Emporium,Distributor,2435874,936716,146704,72371,0,0,0,0,0,3591665,0,3591665
+C-017,Indu Brass Emporium,Distributor,0,0,0,0,921121,774579,3080506,996965,2046959,7820130,0,7820130
+C-018,Pankhuri Brass Emporium,Distributor,5874892,529053,0,0,0,0,0,0,0,6403945,0,6403945
+C-019,Falgun Kitchenware Distributors,Distributor,1285391,289874,799071,0,0,0,0,0,0,2374336,0,2374336
+C-020,Navya Catering Equipment Co,Hotel supply,898261,1115062,136063,0,0,0,0,0,0,2149386,0,2149386
+C-021,Yugal Homeware Distributors,Distributor,698662,850349,0,0,0,0,0,0,0,1549011,0,1549011
+C-022,Bhumi Digital Commerce,Online seller,805469,95333,0,0,0,0,2727,0,0,903529,0,903529
+C-023,Dhruv Home Centre LLP,Retail chain,6786754,2268220,512017,0,0,0,0,39860,766438,10373289,0,10373289
+C-024,Darpan Homeware Distributors,Distributor,4507246,0,0,0,0,0,0,0,0,4507246,0,4507246
+C-025,Mahika Kitchenware Distributors,Distributor,2643689,2667942,205608,0,0,0,0,0,30620,5547859,0,5547859
+C-026,Tanvika Digital Commerce,Online seller,326034,570215,79174,13119,0,0,0,0,0,988542,0,988542
+C-027,Kanak Family Mart Pvt Ltd,Retail chain,8142962,2309572,300653,0,0,0,0,0,55859,10809046,0,10809046
+C-028,Jharna Trading Company,Distributor,1546382,1268331,0,425135,288772,138259,0,0,276642,3943521,0,3943521
+C-029,Pallav Hotelware Traders,Hotel supply,120033,0,229885,0,0,0,0,0,0,349918,0,349918
+C-030,Lalima Brass Emporium,Distributor,710919,180182,53009,0,0,0,0,0,0,944110,0,944110
+C-031,Lokesh Bartan Bhandar,Distributor,2370195,1015351,451773,0,0,0,0,0,0,3837319,0,3837319
+C-032,Jyotsna Utensil Agencies,Distributor,2549450,767838,0,0,252589,241081,0,0,0,3810958,0,3810958
+C-033,Ishani Home Stores Pvt Ltd,Retail chain,11470263,1764273,174970,0,0,0,0,0,0,13409506,0,13409506
+C-034,Barkha Utensil Agencies,Distributor,3022682,363706,791111,178594,0,0,0,0,0,4356093,0,4356093
+C-035,Dhara Online Retail LLP,Online seller,265588,230672,20912,0,0,0,0,0,0,517172,0,517172
+C-036,Nirmal Direct,Online seller,217502,52981,0,0,0,0,0,0,0,270483,0,270483
+C-037,Hridya Digital Commerce,Online seller,635570,242738,0,0,0,0,0,0,0,878308,0,878308
+C-038,Omkar Catering Equipment Co,Hotel supply,703989,115961,126994,0,40115,0,0,0,0,987059,0,987059
+C-039,Prerna Catering Equipment Co,Hotel supply,386943,686796,183164,0,0,0,0,0,0,1256903,0,1256903
+C-040,Gagan Digital Commerce,Online seller,291427,334933,0,0,4020,0,0,0,0,630380,0,630380
+C-041,Jaanvi Kitchenware Distributors,Distributor,3691900,157889,0,0,0,0,0,0,0,3849789,0,3849789
+C-042,Garima Home Centre LLP,Retail chain,3338546,1190211,0,0,0,0,0,0,0,4528757,0,4528757
+C-043,Charvi Kitchenware Distributors,Distributor,1976153,757544,89886,0,0,0,0,0,0,2823583,0,2823583
+C-044,Megh Utensil Agencies,Distributor,768962,406880,0,0,0,0,0,0,0,1175842,0,1175842
+C-045,Saumya Digital Commerce,Online seller,152138,425305,226303,0,0,0,0,0,0,803746,0,803746
+C-046,Ambar Trading Company,Distributor,1111317,310871,0,0,0,0,0,0,0,1422188,0,1422188
+C-047,Sankalp Kitchenware Distributors,Distributor,1174754,0,0,0,0,0,0,0,0,1174754,0,1174754
+C-048,Jivika Utensil Agencies,Distributor,3405188,0,0,0,0,0,0,0,0,3405188,0,3405188
+C-049,Kirti Brass Emporium,Distributor,1207526,1017505,0,0,0,0,0,0,0,2225031,0,2225031
+C-050,Vandana Homeware Distributors,Distributor,1104719,470746,0,0,0,0,0,0,0,1575465,0,1575465
+C-051,Raunak Homeware Distributors,Distributor,312660,232680,0,0,0,0,0,0,0,545340,0,545340
+C-052,Chhavi Kitchenware Distributors,Distributor,2441347,0,0,0,0,0,0,0,0,2441347,0,2441347
+C-053,Udit Utensil Agencies,Distributor,2317299,234453,0,0,0,0,0,0,0,2551752,0,2551752
+C-054,Rachit Home Stores Pvt Ltd,Retail chain,7169195,1734453,1417674,0,0,0,0,0,0,10321322,0,10321322
+C-055,Himadri Hotelware Traders,Hotel supply,0,0,0,0,0,0,0,0,0,0,0,0
+C-056,Ishita Direct,Online seller,259344,222155,0,0,0,0,0,0,0,481499,0,481499
+C-057,Yashas Hospitality Supplies,Hotel supply,854859,931812,562334,158213,0,0,0,0,0,2507218,0,2507218
+C-058,Manthan Trading Company,Distributor,1845696,0,85983,386971,213818,0,0,0,243158,2775626,0,2775626
+C-059,Vihaan Steel House,Distributor,2171387,1238680,0,0,0,0,0,0,0,3410067,0,3410067
+C-060,Komal Utensil Agencies,Distributor,2930617,173186,496150,158577,0,0,0,0,0,3758530,0,3758530
+C-061,Chirag Brass Emporium,Distributor,1506526,1522055,0,0,0,0,0,0,0,3028581,0,3028581
+C-062,Bhavya eRetail Pvt Ltd,Online seller,835469,286537,0,0,0,0,0,0,0,1122006,0,1122006
+C-063,Divit Direct,Online seller,0,0,0,0,0,0,0,0,0,0,0,0
+C-064,Urmila Bartan Bhandar,Distributor,1854009,0,0,0,0,0,0,0,0,1854009,0,1854009
+C-065,Gauravi Steel House,Distributor,4683648,259236,0,98698,624675,0,0,0,0,5666257,0,5666257
+C-066,Chaitanya Enterprises,Distributor,1537267,0,0,0,0,0,0,0,0,1537267,0,1537267
+C-067,Anokhi Lifestyle Retail Pvt Ltd,Retail chain,2635946,1286667,0,0,0,0,0,0,0,3922613,0,3922613
+C-068,Eshan Brass Emporium,Distributor,3409800,0,147554,0,0,0,0,0,0,3557354,0,3557354

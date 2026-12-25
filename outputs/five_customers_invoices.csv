@@ -1,0 +1,175 @@
+invoice_no,invoice_date,customer_code,invoice_amount,scheme_code,ym,customer_name,segment,credit_terms_days,due_date,paid_incl_tds,tds_deducted,open_amount,days_late,ageing_group
+PHW/26-27/00087,2026-04-12,C-010,342363,,2026-04,Toral Home Centre LLP,Retail chain,90,2026-07-11,342363,342,0,0,Settled
+PHW/26-27/00092,2026-04-13,C-010,341285,,2026-04,Toral Home Centre LLP,Retail chain,90,2026-07-12,341285,341,0,0,Settled
+PHW/26-27/00093,2026-04-13,C-010,838551,,2026-04,Toral Home Centre LLP,Retail chain,90,2026-07-12,838551,839,0,0,Settled
+PHW/26-27/00272,2026-05-05,C-010,209956,,2026-05,Toral Home Centre LLP,Retail chain,90,2026-08-03,209956,210,0,0,Settled
+PHW/26-27/00273,2026-05-05,C-010,411812,,2026-05,Toral Home Centre LLP,Retail chain,90,2026-08-03,411812,412,0,0,Settled
+PHW/26-27/00301,2026-05-10,C-010,579202,,2026-05,Toral Home Centre LLP,Retail chain,90,2026-08-08,579202,579,0,0,Settled
+PHW/26-27/00334,2026-05-15,C-010,333732,,2026-05,Toral Home Centre LLP,Retail chain,90,2026-08-13,333732,334,0,0,Settled
+PHW/26-27/00414,2026-05-26,C-010,786585,,2026-05,Toral Home Centre LLP,Retail chain,90,2026-08-24,786585,787,0,0,Settled
+PHW/26-27/00441,2026-05-29,C-010,402745,,2026-05,Toral Home Centre LLP,Retail chain,90,2026-08-27,402745,403,0,0,Settled
+PHW/26-27/00489,2026-06-06,C-010,379317,,2026-06,Toral Home Centre LLP,Retail chain,90,2026-09-04,379317,379,0,0,Settled
+PHW/26-27/00614,2026-06-23,C-010,468059,,2026-06,Toral Home Centre LLP,Retail chain,90,2026-09-21,468059,468,0,0,Settled
+PHW/26-27/00635,2026-06-25,C-010,519365,,2026-06,Toral Home Centre LLP,Retail chain,90,2026-09-23,519365,519,0,0,Settled
+PHW/26-27/00640,2026-06-26,C-010,434724,,2026-06,Toral Home Centre LLP,Retail chain,90,2026-09-24,434724,435,0,0,Settled
+PHW/26-27/00659,2026-06-28,C-010,438816,,2026-06,Toral Home Centre LLP,Retail chain,90,2026-09-26,303222,303,135594,65,61 to 90
+PHW/26-27/00673,2026-06-30,C-010,866582,,2026-06,Toral Home Centre LLP,Retail chain,90,2026-09-28,866582,867,0,0,Settled
+PHW/26-27/00759,2026-07-12,C-010,832248,,2026-07,Toral Home Centre LLP,Retail chain,90,2026-10-10,832248,832,0,0,Settled
+PHW/26-27/00784,2026-07-15,C-010,272010,,2026-07,Toral Home Centre LLP,Retail chain,90,2026-10-13,272010,272,0,0,Settled
+PHW/26-27/00839,2026-07-21,C-010,438228,,2026-07,Toral Home Centre LLP,Retail chain,90,2026-10-19,438228,438,0,0,Settled
+PHW/26-27/00851,2026-07-23,C-010,438350,,2026-07,Toral Home Centre LLP,Retail chain,90,2026-10-21,438350,438,0,0,Settled
+PHW/26-27/00907,2026-07-31,C-010,353404,,2026-07,Toral Home Centre LLP,Retail chain,90,2026-10-29,353404,353,0,0,Settled
+PHW/26-27/01114,2026-08-24,C-010,290736,,2026-08,Toral Home Centre LLP,Retail chain,90,2026-11-22,0,0,290736,8,1 to 30
+PHW/26-27/01162,2026-09-01,C-010,347686,,2026-09,Toral Home Centre LLP,Retail chain,90,2026-11-30,0,0,347686,0,Not due
+PHW/26-27/01180,2026-09-03,C-010,479244,,2026-09,Toral Home Centre LLP,Retail chain,90,2026-12-02,0,0,479244,0,Not due
+PHW/26-27/01208,2026-09-05,C-010,448016,,2026-09,Toral Home Centre LLP,Retail chain,90,2026-12-04,0,0,448016,0,Not due
+PHW/26-27/01220,2026-09-06,C-010,992760,,2026-09,Toral Home Centre LLP,Retail chain,90,2026-12-05,0,0,992760,0,Not due
+PHW/26-27/01270,2026-09-10,C-010,285948,,2026-09,Toral Home Centre LLP,Retail chain,90,2026-12-09,0,0,285948,0,Not due
+PHW/26-27/01340,2026-09-15,C-010,328737,,2026-09,Toral Home Centre LLP,Retail chain,90,2026-12-14,0,0,328737,0,Not due
+PHW/26-27/01367,2026-09-18,C-010,364861,,2026-09,Toral Home Centre LLP,Retail chain,90,2026-12-17,0,0,364861,0,Not due
+PHW/26-27/01425,2026-09-24,C-010,509346,,2026-09,Toral Home Centre LLP,Retail chain,90,2026-12-23,0,0,509346,0,Not due
+PHW/26-27/01433,2026-09-25,C-010,304538,,2026-09,Toral Home Centre LLP,Retail chain,90,2026-12-24,0,0,304538,0,Not due
+PHW/26-27/01477,2026-09-29,C-010,356398,,2026-09,Toral Home Centre LLP,Retail chain,90,2026-12-28,0,0,356398,0,Not due
+PHW/26-27/01643,2026-10-13,C-010,458088,,2026-10,Toral Home Centre LLP,Retail chain,90,2027-01-11,0,0,458088,0,Not due
+PHW/26-27/01683,2026-10-17,C-010,454850,,2026-10,Toral Home Centre LLP,Retail chain,90,2027-01-15,0,0,454850,0,Not due
+PHW/26-27/01724,2026-10-20,C-010,407789,,2026-10,Toral Home Centre LLP,Retail chain,90,2027-01-18,0,0,407789,0,Not due
+PHW/26-27/01776,2026-10-24,C-010,365221,,2026-10,Toral Home Centre LLP,Retail chain,90,2027-01-22,0,0,365221,0,Not due
+PHW/26-27/01845,2026-10-29,C-010,404601,,2026-10,Toral Home Centre LLP,Retail chain,90,2027-01-27,0,0,404601,0,Not due
+PHW/26-27/01870,2026-10-31,C-010,446990,,2026-10,Toral Home Centre LLP,Retail chain,90,2027-01-29,0,0,446990,0,Not due
+PHW/26-27/01909,2026-11-04,C-010,240466,,2026-11,Toral Home Centre LLP,Retail chain,90,2027-02-02,0,0,240466,0,Not due
+PHW/26-27/01968,2026-11-11,C-010,574519,,2026-11,Toral Home Centre LLP,Retail chain,90,2027-02-09,0,0,574519,0,Not due
+PHW/26-27/02019,2026-11-16,C-010,422400,,2026-11,Toral Home Centre LLP,Retail chain,90,2027-02-14,0,0,422400,0,Not due
+PHW/26-27/02104,2026-11-24,C-010,369467,,2026-11,Toral Home Centre LLP,Retail chain,90,2027-02-22,0,0,369467,0,Not due
+PHW/26-27/00029,2026-04-04,C-014,133695,,2026-04,Mrinal Hospitality Supplies,Hotel supply,45,2026-05-19,133695,0,0,0,Settled
+PHW/26-27/00056,2026-04-07,C-014,155038,,2026-04,Mrinal Hospitality Supplies,Hotel supply,45,2026-05-22,155038,0,0,0,Settled
+PHW/26-27/00134,2026-04-18,C-014,124127,,2026-04,Mrinal Hospitality Supplies,Hotel supply,45,2026-06-02,124127,0,0,0,Settled
+PHW/26-27/00143,2026-04-19,C-014,159635,,2026-04,Mrinal Hospitality Supplies,Hotel supply,45,2026-06-03,159635,0,0,0,Settled
+PHW/26-27/00159,2026-04-21,C-014,110205,,2026-04,Mrinal Hospitality Supplies,Hotel supply,45,2026-06-05,110205,0,0,0,Settled
+PHW/26-27/00200,2026-04-25,C-014,107337,,2026-04,Mrinal Hospitality Supplies,Hotel supply,45,2026-06-09,107337,0,0,0,Settled
+PHW/26-27/00215,2026-04-27,C-014,174847,,2026-04,Mrinal Hospitality Supplies,Hotel supply,45,2026-06-11,174847,0,0,0,Settled
+PHW/26-27/00306,2026-05-11,C-014,317463,,2026-05,Mrinal Hospitality Supplies,Hotel supply,45,2026-06-25,317463,0,0,0,Settled
+PHW/26-27/00314,2026-05-12,C-014,237533,,2026-05,Mrinal Hospitality Supplies,Hotel supply,45,2026-06-26,237533,0,0,0,Settled
+PHW/26-27/00328,2026-05-14,C-014,151011,,2026-05,Mrinal Hospitality Supplies,Hotel supply,45,2026-06-28,151011,0,0,0,Settled
+PHW/26-27/00341,2026-05-16,C-014,347769,,2026-05,Mrinal Hospitality Supplies,Hotel supply,45,2026-06-30,347769,0,0,0,Settled
+PHW/26-27/00392,2026-05-22,C-014,317718,,2026-05,Mrinal Hospitality Supplies,Hotel supply,45,2026-07-06,317718,0,0,0,Settled
+PHW/26-27/00410,2026-05-25,C-014,349313,,2026-05,Mrinal Hospitality Supplies,Hotel supply,45,2026-07-09,349313,0,0,0,Settled
+PHW/26-27/00563,2026-06-16,C-014,147195,,2026-06,Mrinal Hospitality Supplies,Hotel supply,45,2026-07-31,147195,0,0,0,Settled
+PHW/26-27/00615,2026-06-23,C-014,154269,,2026-06,Mrinal Hospitality Supplies,Hotel supply,45,2026-08-07,154269,0,0,0,Settled
+PHW/26-27/00616,2026-06-23,C-014,191128,,2026-06,Mrinal Hospitality Supplies,Hotel supply,45,2026-08-07,191128,0,0,0,Settled
+PHW/26-27/00737,2026-07-08,C-014,220797,,2026-07,Mrinal Hospitality Supplies,Hotel supply,45,2026-08-22,220797,0,0,0,Settled
+PHW/26-27/00754,2026-07-11,C-014,66350,,2026-07,Mrinal Hospitality Supplies,Hotel supply,45,2026-08-25,66350,0,0,0,Settled
+PHW/26-27/00755,2026-07-11,C-014,125963,,2026-07,Mrinal Hospitality Supplies,Hotel supply,45,2026-08-25,0,0,125963,97,More than 90
+PHW/26-27/00813,2026-07-18,C-014,123718,,2026-07,Mrinal Hospitality Supplies,Hotel supply,45,2026-09-01,62035,0,61683,90,61 to 90
+PHW/26-27/00874,2026-07-26,C-014,89508,,2026-07,Mrinal Hospitality Supplies,Hotel supply,45,2026-09-09,0,0,89508,82,61 to 90
+PHW/26-27/01116,2026-08-24,C-014,137640,,2026-08,Mrinal Hospitality Supplies,Hotel supply,45,2026-10-08,0,0,137640,53,31 to 60
+PHW/26-27/01271,2026-09-10,C-014,160032,,2026-09,Mrinal Hospitality Supplies,Hotel supply,45,2026-10-25,0,0,160032,36,31 to 60
+PHW/26-27/01397,2026-09-21,C-014,190512,,2026-09,Mrinal Hospitality Supplies,Hotel supply,45,2026-11-05,0,0,190512,25,1 to 30
+PHW/26-27/01451,2026-09-27,C-014,134336,,2026-09,Mrinal Hospitality Supplies,Hotel supply,45,2026-11-11,0,0,134336,19,1 to 30
+PHW/26-27/01551,2026-10-05,C-014,266037,,2026-10,Mrinal Hospitality Supplies,Hotel supply,45,2026-11-19,0,0,266037,11,1 to 30
+PHW/26-27/01612,2026-10-11,C-014,141747,,2026-10,Mrinal Hospitality Supplies,Hotel supply,45,2026-11-25,0,0,141747,5,1 to 30
+PHW/26-27/01711,2026-10-19,C-014,306781,,2026-10,Mrinal Hospitality Supplies,Hotel supply,45,2026-12-03,0,0,306781,0,Not due
+PHW/26-27/01792,2026-10-25,C-014,142314,,2026-10,Mrinal Hospitality Supplies,Hotel supply,45,2026-12-09,0,0,142314,0,Not due
+PHW/26-27/01846,2026-10-29,C-014,158300,,2026-10,Mrinal Hospitality Supplies,Hotel supply,45,2026-12-13,0,0,158300,0,Not due
+PHW/26-27/01847,2026-10-29,C-014,218790,,2026-10,Mrinal Hospitality Supplies,Hotel supply,45,2026-12-13,0,0,218790,0,Not due
+PHW/26-27/01997,2026-11-14,C-014,228588,,2026-11,Mrinal Hospitality Supplies,Hotel supply,45,2026-12-29,0,0,228588,0,Not due
+PHW/26-27/02021,2026-11-16,C-014,172398,,2026-11,Mrinal Hospitality Supplies,Hotel supply,45,2026-12-31,0,0,172398,0,Not due
+PHW/26-27/02052,2026-11-19,C-014,163490,,2026-11,Mrinal Hospitality Supplies,Hotel supply,45,2027-01-03,0,0,163490,0,Not due
+PHW/26-27/02064,2026-11-20,C-014,162864,,2026-11,Mrinal Hospitality Supplies,Hotel supply,45,2027-01-04,0,0,162864,0,Not due
+PHW/26-27/00004,2026-04-01,C-025,221715,,2026-04,Mahika Kitchenware Distributors,Distributor,45,2026-05-16,221715,222,0,0,Settled
+PHW/26-27/00045,2026-04-06,C-025,358895,,2026-04,Mahika Kitchenware Distributors,Distributor,45,2026-05-21,358895,359,0,0,Settled
+PHW/26-27/00106,2026-04-15,C-025,264115,,2026-04,Mahika Kitchenware Distributors,Distributor,45,2026-05-30,264115,264,0,0,Settled
+PHW/26-27/00160,2026-04-21,C-025,208663,,2026-04,Mahika Kitchenware Distributors,Distributor,45,2026-06-05,208663,209,0,0,Settled
+PHW/26-27/00207,2026-04-26,C-025,192338,,2026-04,Mahika Kitchenware Distributors,Distributor,45,2026-06-10,192338,192,0,0,Settled
+PHW/26-27/00492,2026-06-06,C-025,229410,,2026-06,Mahika Kitchenware Distributors,Distributor,45,2026-07-21,229410,229,0,0,Settled
+PHW/26-27/00574,2026-06-17,C-025,320215,,2026-06,Mahika Kitchenware Distributors,Distributor,45,2026-08-01,320215,320,0,0,Settled
+PHW/26-27/00887,2026-07-28,C-025,223407,,2026-07,Mahika Kitchenware Distributors,Distributor,45,2026-09-11,223407,223,0,0,Settled
+PHW/26-27/00935,2026-08-03,C-025,231545,,2026-08,Mahika Kitchenware Distributors,Distributor,45,2026-09-17,231545,232,0,0,Settled
+PHW/26-27/00936,2026-08-03,C-025,447665,,2026-08,Mahika Kitchenware Distributors,Distributor,45,2026-09-17,447665,448,0,0,Settled
+PHW/26-27/00937,2026-08-03,C-025,472206,,2026-08,Mahika Kitchenware Distributors,Distributor,45,2026-09-17,472206,472,0,0,Settled
+PHW/26-27/01035,2026-08-15,C-025,450730,,2026-08,Mahika Kitchenware Distributors,Distributor,45,2026-09-29,450730,451,0,0,Settled
+PHW/26-27/01045,2026-08-16,C-025,351984,,2026-08,Mahika Kitchenware Distributors,Distributor,45,2026-09-30,351984,352,0,0,Settled
+PHW/26-27/01158,2026-08-31,C-025,443068,,2026-08,Mahika Kitchenware Distributors,Distributor,45,2026-10-15,443068,443,0,0,Settled
+PHW/26-27/01165,2026-09-01,C-025,232435,,2026-09,Mahika Kitchenware Distributors,Distributor,45,2026-10-16,232435,232,0,0,Settled
+PHW/26-27/01183,2026-09-03,C-025,275997,,2026-09,Mahika Kitchenware Distributors,Distributor,45,2026-10-18,275997,276,0,0,Settled
+PHW/26-27/01184,2026-09-03,C-025,347415,,2026-09,Mahika Kitchenware Distributors,Distributor,45,2026-10-18,243088,243,104327,43,31 to 60
+PHW/26-27/01211,2026-09-05,C-025,362638,,2026-09,Mahika Kitchenware Distributors,Distributor,45,2026-10-20,362638,363,0,0,Settled
+PHW/26-27/01288,2026-09-11,C-025,215973,,2026-09,Mahika Kitchenware Distributors,Distributor,45,2026-10-26,114692,115,101281,35,31 to 60
+PHW/26-27/01417,2026-09-23,C-025,499280,,2026-09,Mahika Kitchenware Distributors,Distributor,45,2026-11-07,0,0,499280,23,1 to 30
+PHW/26-27/01435,2026-09-25,C-025,280555,,2026-09,Mahika Kitchenware Distributors,Distributor,45,2026-11-09,280555,281,0,0,Settled
+PHW/26-27/01453,2026-09-27,C-025,328209,,2026-09,Mahika Kitchenware Distributors,Distributor,45,2026-11-11,0,0,328209,19,1 to 30
+PHW/26-27/01482,2026-09-29,C-025,253154,,2026-09,Mahika Kitchenware Distributors,Distributor,45,2026-11-13,0,0,253154,17,1 to 30
+PHW/26-27/01483,2026-09-29,C-025,531347,,2026-09,Mahika Kitchenware Distributors,Distributor,45,2026-11-13,0,0,531347,17,1 to 30
+PHW/26-27/01527,2026-10-03,C-025,435563,,2026-10,Mahika Kitchenware Distributors,Distributor,45,2026-11-17,0,0,435563,13,1 to 30
+PHW/26-27/01564,2026-10-06,C-025,147656,,2026-10,Mahika Kitchenware Distributors,Distributor,45,2026-11-20,0,0,147656,10,1 to 30
+PHW/26-27/01636,2026-10-12,C-025,472733,,2026-10,Mahika Kitchenware Distributors,Distributor,45,2026-11-26,0,0,472733,4,1 to 30
+PHW/26-27/01675,2026-10-16,C-025,263832,,2026-10,Mahika Kitchenware Distributors,Distributor,45,2026-11-30,0,0,263832,0,Not due
+PHW/26-27/01739,2026-10-21,C-025,280238,,2026-10,Mahika Kitchenware Distributors,Distributor,45,2026-12-05,0,0,280238,0,Not due
+PHW/26-27/01912,2026-11-04,C-025,340707,,2026-11,Mahika Kitchenware Distributors,Distributor,45,2026-12-19,0,0,340707,0,Not due
+PHW/26-27/01962,2026-11-10,C-025,279972,,2026-11,Mahika Kitchenware Distributors,Distributor,45,2026-12-25,0,0,279972,0,Not due
+PHW/26-27/01972,2026-11-12,C-025,421374,,2026-11,Mahika Kitchenware Distributors,Distributor,45,2026-12-27,0,0,421374,0,Not due
+PHW/26-27/01973,2026-11-12,C-025,493027,,2026-11,Mahika Kitchenware Distributors,Distributor,45,2026-12-27,0,0,493027,0,Not due
+PHW/26-27/02056,2026-11-19,C-025,226599,,2026-11,Mahika Kitchenware Distributors,Distributor,45,2027-01-03,0,0,226599,0,Not due
+PHW/26-27/02067,2026-11-20,C-025,337940,,2026-11,Mahika Kitchenware Distributors,Distributor,45,2027-01-04,0,0,337940,0,Not due
+PHW/26-27/00023,2026-04-03,C-038,95777,,2026-04,Omkar Catering Equipment Co,Hotel supply,45,2026-05-18,95777,0,0,0,Settled
+PHW/26-27/00107,2026-04-15,C-038,158845,,2026-04,Omkar Catering Equipment Co,Hotel supply,45,2026-05-30,158845,0,0,0,Settled
+PHW/26-27/00231,2026-04-29,C-038,181958,,2026-04,Omkar Catering Equipment Co,Hotel supply,45,2026-06-13,181958,0,0,0,Settled
+PHW/26-27/00232,2026-04-29,C-038,309344,,2026-04,Omkar Catering Equipment Co,Hotel supply,45,2026-06-13,309344,0,0,0,Settled
+PHW/26-27/00265,2026-05-03,C-038,174828,,2026-05,Omkar Catering Equipment Co,Hotel supply,45,2026-06-17,174828,0,0,0,Settled
+PHW/26-27/00293,2026-05-08,C-038,143786,,2026-05,Omkar Catering Equipment Co,Hotel supply,45,2026-06-22,143786,0,0,0,Settled
+PHW/26-27/00338,2026-05-15,C-038,196251,,2026-05,Omkar Catering Equipment Co,Hotel supply,45,2026-06-29,196251,0,0,0,Settled
+PHW/26-27/00460,2026-06-01,C-038,126523,,2026-06,Omkar Catering Equipment Co,Hotel supply,45,2026-07-16,126523,0,0,0,Settled
+PHW/26-27/00613,2026-06-22,C-038,100626,,2026-06,Omkar Catering Equipment Co,Hotel supply,45,2026-08-06,100626,0,0,0,Settled
+PHW/26-27/00698,2026-07-04,C-038,114965,,2026-07,Omkar Catering Equipment Co,Hotel supply,45,2026-08-18,74850,0,40115,104,More than 90
+PHW/26-27/01212,2026-09-05,C-038,126994,,2026-09,Omkar Catering Equipment Co,Hotel supply,45,2026-10-20,0,0,126994,41,31 to 60
+PHW/26-27/01502,2026-10-01,C-038,115961,,2026-10,Omkar Catering Equipment Co,Hotel supply,45,2026-11-15,0,0,115961,15,1 to 30
+PHW/26-27/01703,2026-10-18,C-038,110013,,2026-10,Omkar Catering Equipment Co,Hotel supply,45,2026-12-02,0,0,110013,0,Not due
+PHW/26-27/01833,2026-10-28,C-038,201515,,2026-10,Omkar Catering Equipment Co,Hotel supply,45,2026-12-12,0,0,201515,0,Not due
+PHW/26-27/01883,2026-11-01,C-038,144897,,2026-11,Omkar Catering Equipment Co,Hotel supply,45,2026-12-16,0,0,144897,0,Not due
+PHW/26-27/01989,2026-11-13,C-038,137848,,2026-11,Omkar Catering Equipment Co,Hotel supply,45,2026-12-28,0,0,137848,0,Not due
+PHW/26-27/02110,2026-11-24,C-038,109716,,2026-11,Omkar Catering Equipment Co,Hotel supply,45,2027-01-08,0,0,109716,0,Not due
+PHW/26-27/00084,2026-04-11,C-045,38022,,2026-04,Saumya Digital Commerce,Online seller,30,2026-05-11,38022,0,0,0,Settled
+PHW/26-27/00173,2026-04-22,C-045,24959,,2026-04,Saumya Digital Commerce,Online seller,30,2026-05-22,24959,0,0,0,Settled
+PHW/26-27/00185,2026-04-23,C-045,35693,,2026-04,Saumya Digital Commerce,Online seller,30,2026-05-23,35693,0,0,0,Settled
+PHW/26-27/00250,2026-05-01,C-045,47279,,2026-05,Saumya Digital Commerce,Online seller,30,2026-05-31,47279,0,0,0,Settled
+PHW/26-27/00318,2026-05-12,C-045,28776,,2026-05,Saumya Digital Commerce,Online seller,30,2026-06-11,28776,0,0,0,Settled
+PHW/26-27/00350,2026-05-17,C-045,19446,,2026-05,Saumya Digital Commerce,Online seller,30,2026-06-16,19446,0,0,0,Settled
+PHW/26-27/00366,2026-05-19,C-045,43187,,2026-05,Saumya Digital Commerce,Online seller,30,2026-06-18,43187,0,0,0,Settled
+PHW/26-27/00379,2026-05-20,C-045,33144,,2026-05,Saumya Digital Commerce,Online seller,30,2026-06-19,33144,0,0,0,Settled
+PHW/26-27/00391,2026-05-21,C-045,42409,,2026-05,Saumya Digital Commerce,Online seller,30,2026-06-20,42409,0,0,0,Settled
+PHW/26-27/00399,2026-05-23,C-045,24955,,2026-05,Saumya Digital Commerce,Online seller,30,2026-06-22,24955,0,0,0,Settled
+PHW/26-27/00400,2026-05-23,C-045,31162,,2026-05,Saumya Digital Commerce,Online seller,30,2026-06-22,31162,0,0,0,Settled
+PHW/26-27/00418,2026-05-26,C-045,29462,,2026-05,Saumya Digital Commerce,Online seller,30,2026-06-25,29462,0,0,0,Settled
+PHW/26-27/00468,2026-06-02,C-045,25647,,2026-06,Saumya Digital Commerce,Online seller,30,2026-07-02,25647,0,0,0,Settled
+PHW/26-27/00497,2026-06-07,C-045,24651,,2026-06,Saumya Digital Commerce,Online seller,30,2026-07-07,24651,0,0,0,Settled
+PHW/26-27/00507,2026-06-08,C-045,53904,,2026-06,Saumya Digital Commerce,Online seller,30,2026-07-08,53904,0,0,0,Settled
+PHW/26-27/00545,2026-06-13,C-045,34570,,2026-06,Saumya Digital Commerce,Online seller,30,2026-07-13,34570,0,0,0,Settled
+PHW/26-27/00551,2026-06-14,C-045,35706,,2026-06,Saumya Digital Commerce,Online seller,30,2026-07-14,35706,0,0,0,Settled
+PHW/26-27/00848,2026-07-22,C-045,47586,,2026-07,Saumya Digital Commerce,Online seller,30,2026-08-21,47586,0,0,0,Settled
+PHW/26-27/00864,2026-07-24,C-045,28733,,2026-07,Saumya Digital Commerce,Online seller,30,2026-08-23,28733,0,0,0,Settled
+PHW/26-27/00912,2026-07-31,C-045,25102,,2026-07,Saumya Digital Commerce,Online seller,30,2026-08-30,25102,0,0,0,Settled
+PHW/26-27/00930,2026-08-02,C-045,33877,,2026-08,Saumya Digital Commerce,Online seller,30,2026-09-01,33877,0,0,0,Settled
+PHW/26-27/01014,2026-08-12,C-045,29602,,2026-08,Saumya Digital Commerce,Online seller,30,2026-09-11,29602,0,0,0,Settled
+PHW/26-27/01130,2026-08-26,C-045,32145,,2026-08,Saumya Digital Commerce,Online seller,30,2026-09-25,32145,0,0,0,Settled
+PHW/26-27/01131,2026-08-26,C-045,39069,,2026-08,Saumya Digital Commerce,Online seller,30,2026-09-25,39069,0,0,0,Settled
+PHW/26-27/01173,2026-09-02,C-045,26569,,2026-09,Saumya Digital Commerce,Online seller,30,2026-10-02,15753,0,10816,59,31 to 60
+PHW/26-27/01200,2026-09-04,C-045,36573,,2026-09,Saumya Digital Commerce,Online seller,30,2026-10-04,36573,0,0,0,Settled
+PHW/26-27/01237,2026-09-07,C-045,42560,,2026-09,Saumya Digital Commerce,Online seller,30,2026-10-07,0,0,42560,54,31 to 60
+PHW/26-27/01278,2026-09-10,C-045,52304,,2026-09,Saumya Digital Commerce,Online seller,30,2026-10-10,0,0,52304,51,31 to 60
+PHW/26-27/01402,2026-09-21,C-045,33960,,2026-09,Saumya Digital Commerce,Online seller,30,2026-10-21,0,0,33960,40,31 to 60
+PHW/26-27/01403,2026-09-21,C-045,46161,,2026-09,Saumya Digital Commerce,Online seller,30,2026-10-21,0,0,46161,40,31 to 60
+PHW/26-27/01421,2026-09-23,C-045,45374,,2026-09,Saumya Digital Commerce,Online seller,30,2026-10-23,45374,0,0,0,Settled
+PHW/26-27/01428,2026-09-24,C-045,40502,,2026-09,Saumya Digital Commerce,Online seller,30,2026-10-24,0,0,40502,37,31 to 60
+PHW/26-27/01458,2026-09-27,C-045,36338,,2026-09,Saumya Digital Commerce,Online seller,30,2026-10-27,36338,0,0,0,Settled
+PHW/26-27/01532,2026-10-03,C-045,50039,,2026-10,Saumya Digital Commerce,Online seller,30,2026-11-02,0,0,50039,28,1 to 30
+PHW/26-27/01605,2026-10-09,C-045,59258,,2026-10,Saumya Digital Commerce,Online seller,30,2026-11-08,0,0,59258,22,1 to 30
+PHW/26-27/01689,2026-10-17,C-045,36490,,2026-10,Saumya Digital Commerce,Online seller,30,2026-11-16,0,0,36490,14,1 to 30
+PHW/26-27/01705,2026-10-18,C-045,36777,,2026-10,Saumya Digital Commerce,Online seller,30,2026-11-17,0,0,36777,13,1 to 30
+PHW/26-27/01762,2026-10-22,C-045,48425,,2026-10,Saumya Digital Commerce,Online seller,30,2026-11-21,0,0,48425,9,1 to 30
+PHW/26-27/01782,2026-10-24,C-045,68256,,2026-10,Saumya Digital Commerce,Online seller,30,2026-11-23,0,0,68256,7,1 to 30
+PHW/26-27/01806,2026-10-26,C-045,44625,,2026-10,Saumya Digital Commerce,Online seller,30,2026-11-25,0,0,44625,5,1 to 30
+PHW/26-27/01819,2026-10-27,C-045,46761,,2026-10,Saumya Digital Commerce,Online seller,30,2026-11-26,0,0,46761,4,1 to 30
+PHW/26-27/01850,2026-10-29,C-045,34674,,2026-10,Saumya Digital Commerce,Online seller,30,2026-11-28,0,0,34674,2,1 to 30
+PHW/26-27/01932,2026-11-06,C-045,36917,,2026-11,Saumya Digital Commerce,Online seller,30,2026-12-06,0,0,36917,0,Not due
+PHW/26-27/01990,2026-11-13,C-045,27432,,2026-11,Saumya Digital Commerce,Online seller,30,2026-12-13,0,0,27432,0,Not due
+PHW/26-27/02002,2026-11-14,C-045,39106,,2026-11,Saumya Digital Commerce,Online seller,30,2026-12-14,0,0,39106,0,Not due
+PHW/26-27/02139,2026-11-28,C-045,48683,,2026-11,Saumya Digital Commerce,Online seller,30,2026-12-28,0,0,48683,0,Not due
